@@ -11,6 +11,7 @@ import lombok.Setter;
 @NoArgsConstructor
 public class Patient {
 
+
     private  int  patientId;
     private String patientName;
     private String address;
